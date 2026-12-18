@@ -43,8 +43,17 @@ Details: [identity/personality.md](identity/personality.md)
 - **Important values:**
 - **Central fears:**
 - **Internal contradictions:**
+- **Recurring embodied impulse(s):**
 
-Details: [psychology/](psychology/)
+Details: [psychology/](psychology/) and [embodied-impulses.md](psychology/embodied-impulses.md)
+
+## Expressive and dramatic behavior
+
+- **Movement / expressive tendencies:** [Brief summary; context-sensitive, not a fixed movement type.]
+- **Characteristic presence:** [Inner or projected atmosphere, when useful.]
+- **Recurring behavioral strategy:** [Typical ways of pursuing goals; not a script.]
+
+Details: [behavior/expressive-patterns.md](behavior/expressive-patterns.md)
 
 ## Knowledge and capabilities
 
