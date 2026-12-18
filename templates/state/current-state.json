@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "character_id": "character-id",
+  "last_updated": null,
+  "location": null,
+  "physical": {
+    "condition": null,
+    "injuries": [],
+    "needs": {},
+    "notes": null
+  },
+  "emotional": {
+    "primary": null,
+    "secondary": [],
+    "intensity": null,
+    "triggers": [],
+    "notes": null
+  },
+  "mental": {
+    "focus": null,
+    "active_concerns": [],
+    "current_goals": [],
+    "notes": null
+  },
+  "social": {
+    "present_characters": [],
+    "recent_interactions": [],
+    "immediate_tensions": []
+  },
+  "scene": {
+    "world_id": null,
+    "scene_id": null,
+    "in_world_datetime": null,
+    "summary": null
+  },
+  "update_provenance": {
+    "source_event_ids": [],
+    "editorial_status": "proposed"
+  }
+}
