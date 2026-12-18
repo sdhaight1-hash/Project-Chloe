@@ -6,7 +6,7 @@ Use this procedure when collaborating with the user to develop or refine a chara
 
 1. Read `CONTEXT.md`, `DOSSIER.md`, and `AGENTS.md`.
 2. Read relevant domain records for the current development objective.
-3. Read [Character Development Session Protocol](../../../docs/CHARACTER_DEVELOPMENT_SESSION_PROTOCOL.md), [Dynamic Contextual Questioning Framework](../../../docs/DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md), and [Question Design Guidelines](../../../docs/QUESTION_DESIGN_GUIDELINES.md).
+3. Read [Character Development Session Protocol](../../../docs/CHARACTER_DEVELOPMENT_SESSION_PROTOCOL.md), [Dynamic Contextual Questioning Framework](../../../docs/DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md), and [Question Design Guidelines](../../../docs/QUESTION_DESIGN_GUIDELINES.md). When analyzing a supplied visual reference, also read and follow [Physical Reference Image Analysis Protocol](../../../docs/PHYSICAL_REFERENCE_IMAGE_ANALYSIS_PROTOCOL.md).
 4. Review `development/INQUIRY.md` when present.
 5. Identify what is established, proposed, inferred, unknown, intentionally unresolved, or previously declined.
 
