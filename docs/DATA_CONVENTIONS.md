@@ -28,6 +28,18 @@ When relevant, identify the source of a character's knowledge:
 
 Also record confidence when uncertainty materially affects portrayal. Confidence is descriptive, not a claim of mathematical precision.
 
+## Characterization evidence
+
+When recording a psychological interpretation, behavioral tendency, expressive pattern, or development claim, distinguish:
+
+- **Observation:** what the character demonstrably did, said, or experienced.
+- **Interpretation:** what the author or analyst thinks the behavior may mean.
+- **Pattern:** a recurring tendency supported by more than one relevant observation, where possible.
+- **Counterexample:** a meaningful instance that complicates or contradicts the pattern.
+- **Condition:** the context in which the pattern tends to appear or disappear.
+
+Link interpretations and patterns to accepted scenes, experience records, or explicit author decisions. Do not turn a single scene into a permanent trait without authorial intent. Mark uncertain interpretations as inferred or proposed.
+
 ## Perspective labels
 
 Use explicit language to distinguish:
@@ -75,7 +87,7 @@ Do not force every workspace to contain every layer or directory. Create records
 
 ## AI update policy
 
-AI output is not automatically canon. Generated changes must be:
+AI output is not canon. Generated changes must be:
 1. Traceable to an accepted scene, source, or explicit author instruction.
 2. Scoped to the correct character, story, series, and continuity branch.
 3. Marked proposed unless the author explicitly authorized the update.
@@ -86,7 +98,7 @@ Separate drafting, review, author acceptance, and continuity updates. Do not mut
 ## File naming
 
 - Use lowercase kebab-case for filenames.
-- Use Markdown for explanatory and authored content.
+- Use Markdown for explanatory and authored records.
 - Use JSON for structured state where a schema is documented.
 - Prefer one subject or concern per file.
 - Avoid duplicate sources of truth. Indexes and summaries should point to canonical records rather than independently redefining them.
