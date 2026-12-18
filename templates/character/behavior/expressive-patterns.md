@@ -5,7 +5,7 @@
 
 Record recurring observable ways this character moves, occupies space, handles objects, uses their voice, and behaves with other people. Describe tendencies and conditions, not immutable rules. This is a writing aid, not a personality classification.
 
-Use the [Character Portrayal Model](../../../docs/CHARACTER_PORTRAYAL_MODEL.md) for the framework and terminology.
+Use the [Character Portrayal Model](../../../docs/CHARACTER_PORTRAYAL_MODEL.md) for the framework and terminology. For the detailed record of this character's recurring bodily movement, physical habits, mannerisms, involuntary movements, and interaction with the physical environment, use [physicality.md](physicality.md) and the [Physicality Model](../../../docs/PHYSICALITY_MODEL.md). This file should focus on how physical expression connects with broader social, vocal, and dramatic behavior; avoid duplicating the detailed physicality record.
 
 ## Baseline movement tendencies
 
