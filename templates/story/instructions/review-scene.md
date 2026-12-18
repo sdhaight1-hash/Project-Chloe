@@ -10,9 +10,12 @@
 2. Retrieve relevant accepted scenes, story canon, chronology, perspective rules, and participating character records.
 3. Check continuity of time, location, causality, knowledge, relationships, state, and arc progression.
 4. Check narrator and viewpoint access, including secrets and dramatic irony.
-5. Distinguish actual contradictions from deliberate ambiguity, unreliable narration, differing memories, and alternate drafts.
-6. Report each issue with a concise explanation and links to supporting records.
-7. Keep suggested prose revisions separate from proposed canon corrections.
+5. Check dramatic action: given circumstances, moment-before, objectives, obstacles, tactic changes, subtext, and status shifts where relevant.
+6. Check whether expressive movement and psychological cues are specific, purposeful, and consistent with the circumstances without becoming rigid or repetitive.
+7. Distinguish actual contradictions from deliberate ambiguity, unreliable narration, differing memories, and alternate drafts.
+8. Distinguish a scene-specific choice from evidence of a durable character pattern or development.
+9. Report each issue with a concise explanation and links to supporting records.
+10. Keep suggested prose revisions separate from proposed canon corrections.
 
 ## Output
 A review report under the working continuity area or drafts, containing:
