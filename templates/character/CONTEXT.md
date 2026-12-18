@@ -12,7 +12,7 @@ This file is the navigation layer for this character workspace. Read it after `C
 
 | Area | Purpose |
 |---|---|
-| `identity/` | Background, appearance, temperament, voice |
+| `identity/` | Background, physical appearance, physical history, temperament, voice |
 | `psychology/` | Motivations, values, fears, beliefs, embodied impulses, internal conflicts |
 | `knowledge/` | Education, skills, interests, expertise, worldview |
 | `relationships/` | This character's perspective on other people |
@@ -27,11 +27,14 @@ Directories are created as needed. An empty directory is not a requirement and m
 
 ## Retrieval routes
 
+### Develop physical characterization
+Read `identity/appearance.md` and the [Physical Characterization Model](../../docs/PHYSICAL_CHARACTERIZATION_MODEL.md). Retrieve relevant physical history, character statements, accepted experiences, and social interactions as needed. Give additional descriptive attention to aspects whose personal, social, narrative, or distinctive significance warrants it; do not assume every feature needs equal depth.
+
 ### Write a scene
 Start from the story's scene brief and narrative perspective. Retrieve this character's dossier, current state, relevant psychology and embodied impulses, expressive behavior, knowledge, relationships with scene participants, and only the memories or experiences that bear on the scene. The scene brief owns immediate circumstances, objectives, obstacles, tactics, subtext, status dynamics, and moment-before.
 
 ### Review characterization
-Read the relevant accepted scenes and compare the portrayal with this character's established psychology, knowledge, behavior, and relationship records. Distinguish baseline tendencies from scene-specific choices. Do not treat one draft as evidence of permanent characterization.
+Read the relevant accepted scenes and compare the portrayal with this character's established psychology, knowledge, behavior, and relationship records. Distinguish baseline tendencies from scene-specific choices. Do not treat one draft as evidence of permanent characterization. Reassess descriptive priorities when new information changes what matters to the character or story.
 
 ### Update after an accepted event
 Use the accepted story scene/event as evidence. Create or update only the affected character-specific experience, memory, knowledge, relationship, state, or development records. A single scene may support a new observation without proving a permanent pattern. Keep each record perspective-specific and link it back to the source event.
@@ -44,4 +47,4 @@ Indexes and the dossier are navigational summaries. They must link to canonical 
 
 ## Project conventions
 
-See [data conventions](../../docs/DATA_CONVENTIONS.md), the [character portrayal model](../../docs/CHARACTER_SYSTEM.md#3-character-portrayal-model), and the [ICM workspace model](../../docs/ICM_WORKSPACE_MODEL.md) for status, provenance, chronology, context layers, and update rules.
+See [data conventions](../../docs/DATA_CONVENTIONS.md), the [character portrayal model](../../docs/CHARACTER_SYSTEM.md#3-character-portrayal-model), the [physical characterization model](../../docs/PHYSICAL_CHARACTERIZATION_MODEL.md), and the [ICM workspace model](../../docs/ICM_WORKSPACE_MODEL.md) for status, provenance, chronology, context layers, and update rules.
