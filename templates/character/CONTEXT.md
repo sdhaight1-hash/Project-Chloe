@@ -1,12 +1,12 @@
 # Character Context Index
 
-This file is the navigation map for this character workspace.
+This file is the navigation layer for this character workspace. Read it after `CLAUDE.md`. Do not load every linked record by default.
 
 ## Read first
 
-- `DOSSIER.md` — concise overview and links to core records.
-- `state/current-state.json` — present circumstances.
-- `AGENTS.md` — portrayal and update rules.
+- `DOSSIER.md` — concise overview and links to canonical character records.
+- `AGENTS.md` — reusable characterization, writing, and update procedures.
+- `state/current-state.json` — present circumstances, when relevant to the task.
 
 ## Record areas
 
@@ -25,10 +25,23 @@ This file is the navigation map for this character workspace.
 
 Directories are created as needed. An empty directory is not a requirement and missing records should not be treated as negative facts.
 
-## Retrieval guidance
+## Retrieval routes
 
-For a scene, start with current state and the relevant participants. Then follow links to the specific relationships, experiences, knowledge, and psychological patterns that matter. Do not load every record by default.
+### Write a scene
+Start from the story's scene brief and narrative perspective. Retrieve this character's dossier, current state, relevant psychology, knowledge, relationships with scene participants, and only the memories or experiences that bear on the scene.
 
-## Canon status
+### Review characterization
+Read the relevant accepted scenes and compare the portrayal with this character's established psychology, knowledge, behavior, and relationship records. Do not treat one draft as evidence of permanent characterization.
 
-See [project data conventions](../../docs/DATA_CONVENTIONS.md) for status, provenance, chronology, and AI update rules.
+### Update after an accepted event
+Use the accepted story scene/event as evidence. Create or update only the affected character-specific experience, memory, knowledge, relationship, or state records. Keep each record perspective-specific and link it back to the source event.
+
+## Canonical ownership
+
+This workspace owns this character's identity, psychology, knowledge, personal experiences, memories, relationship perspectives, and current state. Story membership, accepted scene prose, shared world canon, and story chronology belong in their respective story or world workspaces.
+
+Indexes and the dossier are navigational summaries. They must link to canonical records rather than establish duplicate sources of truth.
+
+## Project conventions
+
+See [data conventions](../../docs/DATA_CONVENTIONS.md) and the [ICM workspace model](../../docs/ICM_WORKSPACE_MODEL.md) for status, provenance, chronology, context layers, and update rules.
