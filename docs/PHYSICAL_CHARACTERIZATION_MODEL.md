@@ -8,6 +8,8 @@ This model describes how to document physical reality, the character's awareness
 
 The model is iterative. Initial physical facts can be established before the character's subjective relationship with them is understood. As biography, personality, relationships, culture, experiences, and voice develop, earlier interpretations and descriptive priorities should be revisited.
 
+Physical form and physicality are related but distinct. This document focuses on the body's form and the character's relationship with it. For recurring movement, habits, mannerisms, involuntary movements, physical communication, and interaction with surroundings, use the [Physicality Model](PHYSICALITY_MODEL.md) and the character's `behavior/physicality.md` record.
+
 ## 1. Separate the dimensions of information
 
 For any relevant physical characteristic, distinguish the following dimensions. They are related but independent; not every dimension needs an entry for every feature.
@@ -64,8 +66,8 @@ Potential areas include:
 - Neck, shoulders, chest, breasts, back, ribcage, torso, waist, abdomen, hips, pelvis, buttocks.
 - Arms, hands, fingers, legs, thighs, knees, calves, ankles, and feet.
 - Overall height, weight, proportions, musculature, and body composition.
-- Posture, gait, coordination, habitual gestures, and physical manner.
-- Voice: pitch, resonance, texture, accent, cadence, and other relevant qualities.
+- Posture and body alignment as physical characteristics; detailed recurring movement and physical behavior are documented in the Physicality Model.
+- Voice: pitch, resonance, texture, accent, cadence, and other relevant qualities; broader vocal and communication behavior belongs in the voice and expressive-behavior records.
 
 This is a reference catalog, not a mandatory checklist. Not every feature deserves equal detail. A feature can have several different dimensions of description: its physical form, the character's awareness of it, their subjective experience, its history, and how others respond to it.
 
