@@ -73,6 +73,14 @@ Descriptive depth is an editorial decision informed by these dimensions, not a m
 
 This principle applies across domains, not only physical appearance. See [Physical Characterization Model](PHYSICAL_CHARACTERIZATION_MODEL.md) for the detailed physical application.
 
+## Collaborative authorship and contribution provenance
+
+The AI may originate creative material during character development; it is not restricted to asking the user to supply every detail. The user retains ultimate creative authority. Track provenance when useful: `user_originated`, `ai_proposed`, `collaborative`, or `source_derived`. Provenance is distinct from editorial status. An AI-originated idea can become established after user acceptance; a user-originated thought can remain exploratory or proposed. Never infer acceptance from repetition, silence, or plausibility.
+
+## Inquiry states
+
+Suggested states for persistent development inquiries: `unexplored`, `open`, `in_progress`, `answered`, `deferred`, `unresolved`, `declined`, and `revisit`. An unanswered question is not automatically a deficiency. Do not repeatedly reopen a topic the user has deliberately settled or declined. A character's established lack of opinion is not the same as an unanswered author inquiry.
+
 ## Dates and chronology
 
 Use ISO 8601 dates where known: `YYYY-MM-DD`. If only an approximate date is known, say so; do not invent precision. Keep in-world dates distinct from real-world timestamps when both matter.
