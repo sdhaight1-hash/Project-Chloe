@@ -27,7 +27,7 @@ Details: [identity/profile.md](identity/profile.md)
 
 ## Appearance
 
-[Short identifying summary.]
+[Short identifying summary. Include only the most identifying and relevant physical details; the detailed record should carry the fuller, time-aware physical characterization and its attentional priorities.]
 
 Details: [identity/appearance.md](identity/appearance.md)
 
