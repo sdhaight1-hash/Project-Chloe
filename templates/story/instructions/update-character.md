@@ -16,12 +16,16 @@ Update only the records warranted by the accepted event:
 5. Current state: present-tense changes supported by the event.
 6. History: only if the event becomes a durable biographical milestone.
 7. Arc evidence: link the event to a stage or turning point when relevant.
+8. Expressive behavior: only if the accepted event provides meaningful evidence of a recurring pattern or an author-approved change.
+9. Embodied impulse: only if the event supports a revised interpretation or an author-approved development; a dramatic gesture in one scene is not enough by itself.
 
 ## Rules
 - Link every durable update to the accepted scene/event ID.
+- Separate observable behavior from psychological interpretation.
+- Mark uncertain interpretations as proposed or inferred; do not silently establish them.
+- Preserve meaningful counterexamples and note the circumstances under which a pattern appears.
 - Do not synchronize different characters' memories or relationship perspectives.
 - Do not infer a permanent psychological change from a temporary reaction.
-- Keep proposed interpretations separate from established changes.
 - Do not update unaffected characters merely because they appeared in the scene.
 - Preserve prior records and change history.
 
