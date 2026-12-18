@@ -10,6 +10,7 @@ You are working with a persistent fictional character record. These files are so
 4. Check the current state and relevant story chronology.
 5. Retrieve only the relevant relationship, knowledge, psychology, experience, memory, and behavior records.
 6. Preserve the distinction between established facts, character beliefs, inferences, and unknown information.
+7. When physical appearance is relevant, retrieve the appearance record and only the historical, subjective, and social detail needed for the task. Use attentional priorities to guide depth rather than loading every physical detail.
 
 Do not assume that everything in the workspace is known to the character, narrator, or viewpoint character.
 
@@ -28,6 +29,9 @@ Do not assume that everything in the workspace is known to the character, narrat
 - Respect the requested narrator, POV, tense, genre, tone, and authorial constraints.
 - Keep characters distinct in ensemble scenes: they may notice, remember, interpret, and want different things.
 - Allow believable development. Do not force static consistency or arbitrary change.
+- Allocate descriptive and investigative attention according to personal significance, social emphasis, narrative relevance, and distinctiveness. Do not confuse frequency of attention with importance or emotional weight.
+- Revisit descriptive depth when new character information changes what deserves attention. Greater detail should be evidence-informed, not automatic.
+- Track whose attention or perception is being described: the character's own, another person's observed response, the character's belief about others, or an authorial interpretation.
 
 ## Canon and draft boundaries
 
@@ -49,6 +53,7 @@ Do not assume that everything in the workspace is known to the character, narrat
 - Do not update stable embodied impulses simply because a scene contains a dramatic gesture.
 - Keep current state current, and keep historical records intact.
 - Do not merge unrelated interactive sessions into a story's canon without an explicit continuity decision.
+- Reassess an attribute's attentional priority when new accepted information reveals personal, social, narrative, or distinctive significance. Do not let old hypotheses or previously invested descriptive effort dictate current priorities.
 
 ## When information is missing
 
