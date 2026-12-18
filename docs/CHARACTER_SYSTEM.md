@@ -10,10 +10,11 @@ The system should serve a writer working on a scene, chapter, story arc, or seri
 
 - How would this character plausibly react in these circumstances, given their history and current state?
 - What would they notice, misunderstand, conceal, remember, or avoid saying?
+- How do they express themselves physically and socially?
+- What are they trying to accomplish in this particular scene, and how do their tactics change?
 - How does their behavior differ with another particular character?
 - What has changed in them over the course of the story, and what has not?
 - What does the author know that this character, viewpoint character, or narrator does not?
-- How can several characters participate in the same event without becoming interchangeable?
 
 The aim is not to make characters mechanically consistent or predictable. It is to make their choices psychologically legible, context-sensitive, and continuous while leaving room for contradiction, surprise, growth, and authorial intent.
 
@@ -24,19 +25,107 @@ A persistent character is represented by several related kinds of information:
 | Domain | What it represents | Typical change rate |
 |---|---|---|
 | Identity | Who this person is: name, background, appearance, stable traits | Low |
-| Psychology | Motivations, values, fears, beliefs, conflicts, coping patterns | Low to medium |
+| Psychology | Motivations, values, fears, beliefs, conflicts, coping patterns, underlying impulses | Low to medium |
 | Knowledge | What the character knows, can do, and believes they know | Medium |
 | Relationships | The character's perspective on other people and their shared history | Medium to high |
 | Experiences | Specific events the character lived through or learned about | Append-only in principle |
 | Memory | What the character retains, how they interpret it, and how readily they recall it | Continuous |
 | State | Current condition, emotions, goals, location, and immediate circumstances | High |
-| Behavior | Habits, social patterns, decision tendencies, voice, and mannerisms | Medium |
+| Behavior | Expressive movement, social patterns, habitual tactics, voice, and mannerisms | Medium |
 
 These are separate because they answer different questions. A character's stable disposition is not the same thing as their mood today. A fact in world canon is not automatically something a character knows. An event is not the same thing as the character's memory or interpretation of it.
 
 Characters should be understood in relation to a cast, a story, and a world. A shared event can affect several characters differently; a relationship is not necessarily reciprocal or symmetrical; and no character should inherit another character's private knowledge merely because the author or model knows it.
 
-## 3. The layers of the system
+## 3. Character portrayal model
+
+Project Chloe uses three complementary acting and characterization lenses. They are practical creative vocabularies, not scientific personality tests or deterministic rules.
+
+### Expressive movement and behavior — Laban-informed
+
+This lens asks: **How does the character tend to express energy and intention through movement?**
+
+Use Laban Movement Analysis concepts to describe observable qualities of movement:
+
+- **Weight:** light or strong.
+- **Time:** sustained or sudden.
+- **Space:** indirect or direct.
+- **Flow:** free or bound.
+
+The eight familiar effort actions combine these qualities:
+
+| Action | Effort qualities |
+|---|---|
+| Press | Strong, sustained, direct |
+| Wring | Strong, sustained, indirect |
+| Slash | Strong, sudden, indirect |
+| Punch | Strong, sudden, direct |
+| Float | Light, sustained, indirect |
+| Glide | Light, sustained, direct |
+| Flick | Light, sudden, indirect |
+| Dab | Light, sudden, direct |
+
+Treat these as a vocabulary for describing a movement in a particular moment, not labels to assign permanently to a person. A character may have habitual movement tendencies, but those tendencies vary with purpose, environment, physical condition, emotion, social role, and deliberate performance.
+
+Record concrete examples: how they enter a room, handle an object, cross a crowded space, occupy a chair, approach someone, or react when startled. Observable behavior is more useful than an unsupported adjective.
+
+### Embodied psychological impulse — Chekhov-informed
+
+This lens asks: **What underlying impulse or image could organize the character's physical and psychological behavior?**
+
+A psychological gesture is a concise physical metaphor for an inner drive: shielding, reaching, grasping, pushing away, expanding, shrinking, lifting, crushing, and so on. It is a generative acting tool, not a literal movement the character must constantly perform.
+
+A character described as controlling might be driven by a need to grasp and secure what they fear losing; another might be driven to crush resistance. Similar outward behavior can arise from different inner needs. Record the impulse, its emotional logic, and the evidence behind the interpretation.
+
+A character's **center** can be used as an imaginative acting cue for where their presence seems to originate (for example, head, chest, hips, or stomach). Do not treat these associations as anatomy-based facts or universal personality categories.
+
+Distinguish:
+- **Inner atmosphere:** the felt emotional climate the character carries.
+- **Projected atmosphere:** the quality other people may experience from their presence.
+- **Scene atmosphere:** the emotional pressure created by the place, circumstances, and other participants.
+
+These can conflict. A frightened character may project authority; a warm person may become guarded in a hostile room.
+
+### Dramatic behavior — Stanislavski and related acting frameworks
+
+This lens asks: **What is the character doing in this specific scene, and why?**
+
+Build scene behavior from:
+- **Given circumstances:** the relevant enduring and immediate conditions, including time, place, recent events, obligations, constraints, social rules, and stakes.
+- **Objective:** what the character wants to achieve now.
+- **Obstacle:** what prevents or complicates that objective.
+- **Tactic:** what the character does to overcome the obstacle. Tactics can change while the objective remains.
+- **Action / subtext:** what the character is doing through their words and behavior, which may differ from the literal meaning of what they say.
+- **Status:** the changing relational position between participants, expressed through access, attention, interruption, silence, pace, topic control, and other interactional behavior. Status is relational and situational, not simply rank.
+- **Moment before:** what the character was already doing, thinking, feeling, or pursuing immediately before the scene begins.
+
+These are scene-specific working elements. The dossier may preserve enduring circumstances, recurring objectives, common tactics, and habitual conflicts, but it must not pre-write the behavior of every future scene.
+
+### How the lenses work together
+
+The three lenses are complementary, not interchangeable:
+
+| Lens | Main question | Primary home |
+|---|---|---|
+| Expressive movement | How does intention show up physically? | Character behavior record; specific expression in scene |
+| Embodied impulse | What inner drive or image organizes the behavior? | Character psychology record |
+| Dramatic action | What are they trying to do here, against what resistance, and by what means? | Scene brief and scene record |
+
+A psychological impulse may influence movement and tactics, but it does not dictate them. The same objective can be pursued with different movement qualities and tactics. A character can consciously mask their habitual expression, behave against type, or surprise themselves.
+
+## 4. Character baseline, scene behavior, and development
+
+Keep three time-scales separate:
+
+1. **Character baseline:** recurring tendencies, impulses, expressive habits, values, fears, durable pressures, and common strategies.
+2. **Scene behavior:** the immediate circumstances, moment before, objective, obstacle, tactic, subtext, status relationship, and actual behavior in this scene.
+3. **Development:** changes to the baseline or to a recurring strategy over story time, supported by accepted experience and authorial intent.
+
+The baseline is a source of plausible options, not a script. Scene circumstances and character choices can override it. A deviation is not automatically inconsistency; it may be deliberate concealment, adaptation, stress, growth, regression, or an unusual circumstance.
+
+Do not infer a permanent trait from one scene. Repeated behavior can support a pattern, but the author should distinguish observation from interpretation. Record counterexamples and conditions under which a pattern does not apply.
+
+## 5. The layers of the system
 
 ### Character record
 
@@ -60,7 +149,7 @@ A temporary, task-specific packet assembled for a particular writing task. It co
 
 The model receives this context and produces prose, dialogue, analysis, or a proposed narrative update. Durable updates are recorded separately under the rules in this repository.
 
-## 4. Narrative perspective is not character identity
+## 6. Narrative perspective is not character identity
 
 Keep these concepts distinct:
 
@@ -76,7 +165,7 @@ The framework should accommodate first-person narration, third-person limited, t
 
 For a limited viewpoint, prose should not casually reveal another character's private thoughts or inaccessible information. Omniscient narration may access broader information when the author requests it. An unreliable narrator may distort or omit information without changing the underlying world record. The author and writing system may know a secret that neither the narrator nor the viewpoint character can disclose.
 
-## 5. Truth, belief, and knowledge boundaries
+## 7. Truth, belief, and knowledge boundaries
 
 Every meaningful statement should be understood in context:
 
@@ -92,7 +181,7 @@ Do not collapse these categories. A character may be wrong, deceived, uninformed
 
 Knowledge records should identify how information was acquired when it matters: direct experience, observation, conversation, document, instruction, inference, or rumor.
 
-## 6. Canon and change control
+## 8. Canon and change control
 
 Information carries an editorial status:
 
@@ -107,7 +196,7 @@ Distinguish between ephemeral creative choices and durable story changes. A sent
 
 A character may change. Change should be supported by experience, reflection, repetition, or a meaningful turning point—not by a single convenient generation. Equally, do not force a character to remain static merely to preserve a superficial trait checklist.
 
-## 7. Memory and experience
+## 9. Memory and experience
 
 An experience record preserves what happened in the story. A memory record captures what the character retained and how they understand it. These are related but not identical.
 
@@ -125,7 +214,7 @@ Memory is selective. Characters may forget details, misremember, reinterpret eve
 
 Keep accepted story/event records. Summaries and memory indexes are navigational aids, not replacements for source records. Different characters may retain different details and form conflicting memories of the same scene.
 
-## 8. Relationships are perspective-specific
+## 10. Relationships are perspective-specific
 
 A relationship is not merely a label such as friend, rival, or partner. It is a changing, asymmetric model of how one character understands another.
 
@@ -140,7 +229,7 @@ A relationship record may include:
 
 Two characters can experience the same event and remember or interpret it differently. Their records should not be forcibly synchronized. For ensemble writing, retrieve the relevant relationship perspectives for the characters present rather than flattening the cast into a single shared relationship label.
 
-## 9. Writing-task context retrieval
+## 11. Writing-task context retrieval
 
 Do not load the entire character folder or entire story bible for every generation.
 
@@ -151,36 +240,38 @@ A writing request should identify the task and retrieve context according to its
 3. Scene participants and their current states.
 4. Relevant relationship records between participants.
 5. Relevant recent and formative experiences and memories.
-6. Applicable identity, psychological patterns, goals, and conflicts.
-7. Knowledge each character can legitimately access.
-8. Voice and behavioral examples when dialogue or close characterization is required.
-9. Narrative mode: narrator, POV, viewpoint character, tense, and permitted information access.
+6. Applicable identity, psychological patterns, embodied impulses, expressive behavior, goals, and conflicts.
+7. Scene-specific given circumstances, objectives, obstacles, tactics, subtext, status dynamics, and moment-before.
+8. Knowledge each character can legitimately access.
+9. Voice and behavioral examples when dialogue or close characterization is required.
+10. Narrative mode: narrator, POV, viewpoint character, tense, and permitted information access.
 
 This is a relevance guide, not a fixed checklist. A brief dialogue exchange may need little history; a major turning point may require extensive psychological and chronological context. Multi-character scenes should account for differences in what each participant knows, wants, notices, and believes.
 
 The resulting context packet must distinguish authoritative facts from beliefs, uncertainty, and author-only information. It should also tell the model which details are binding continuity and which are open creative space.
 
-## 10. Drafting, acceptance, and continuity updates
+## 12. Drafting, acceptance, and continuity updates
 
 A practical writing lifecycle:
 
 1. Identify the story, scene, requested narrative mode, participants, and author constraints.
 2. Retrieve relevant story and character context.
-3. Draft prose that respects each participant's psychology, knowledge, relationships, and current circumstances.
-4. Check the draft for continuity, viewpoint leakage, knowledge violations, and unsupported canon changes.
-5. Present unresolved or consequential creative choices to the author when needed.
-6. Once the author accepts the scene, record its durable events and update affected character records.
-7. Preserve ambiguity where the story intentionally leaves something unresolved.
+3. Establish the scene's immediate circumstances and each participant's active objective, obstacles, and likely tactics.
+4. Draft prose that respects each participant's psychology, knowledge, relationships, expressive tendencies, and current circumstances.
+5. Check the draft for continuity, viewpoint leakage, knowledge violations, and unsupported canon changes.
+6. Present unresolved or consequential creative choices to the author when needed.
+7. Once the author accepts the scene, record its durable events and update affected character records.
+8. Preserve ambiguity where the story intentionally leaves something unresolved.
 
 Not every sentence or exchange deserves a permanent record. Prefer consequential events and durable changes over transcript accumulation. Draft text, accepted story canon, and AI-suggested alternatives must remain distinguishable.
 
-## 11. Interactive portrayal as a secondary mode
+## 13. Interactive portrayal as a secondary mode
 
 Roleplay and interactive character simulation use the same character records, story/world facts, knowledge boundaries, and update rules. The interaction layer changes how the model receives turns and returns responses; it does not require a separate character ontology.
 
 An interactive session may create experiences and state changes that can later be incorporated into a story, but only through an explicit continuity decision. Do not automatically merge unrelated roleplay sessions into a book's canon.
 
-## 12. Multiple characters and shared worlds
+## 14. Multiple characters and shared worlds
 
 World canon and character knowledge are separate scopes.
 
@@ -190,7 +281,7 @@ A story may contain multiple arcs, viewpoints, timelines, and even alternate or 
 
 A character dossier should be portable between compatible worlds only when its world-specific references and assumptions are resolved. A character's identity must not accidentally absorb facts from another isolated setting.
 
-## 13. Implementation sequence
+## 15. Implementation sequence
 
 The initial implementation is deliberately file-based:
 
@@ -204,12 +295,16 @@ The initial implementation is deliberately file-based:
 
 The filesystem is the source material, not a magical database. If the project later needs transactional updates, graph queries, or multi-user concurrency, introduce the smallest appropriate data service without changing the conceptual model.
 
-## 14. Success criteria
+## 16. Success criteria
 
 The foundation is useful when a creator can:
 - Understand a character without reading a conversation transcript.
 - Write a scene involving several characters without flattening their differences.
 - Maintain character voice, motivation, and continuity across a long work.
+- Portray movement and physical presence with specificity rather than generic mannerisms.
+- Give characters distinct inner impulses beneath superficially similar traits.
+- Build scene action from objectives, obstacles, tactics, subtext, and relational status.
+- Allow a character to behave against their baseline for a legible reason.
 - Choose narrative perspective without changing character identity.
 - Distinguish what the author, narrator, viewpoint character, and other characters know.
 - Find the source for an important claim about a character or story event.
@@ -219,11 +314,10 @@ The foundation is useful when a creator can:
 - Review and approve AI-proposed changes before they become canon.
 - Reuse the same character foundation for interactive portrayal without making roleplay the system's primary purpose.
 
+## 17. Workspace and context architecture
 
-## 15. Workspace and context architecture
+The character model is implemented within the ICM-inspired workspace architecture described in [ICM_WORKSPACE_MODEL.md](ICM_WORKSPACE_MODEL.md). A character workspace follows the same layered approach: identity and invariant rules, navigation, task instructions/procedures, persistent canonical records, and temporary working artifacts.
 
-The character model is implemented within the ICM-inspired workspace architecture described in [ICM_WORKSPACE_MODEL.md](ICM_WORKSPACE_MODEL.md). A character workspace follows the same layered approach: identity and invariant rules, navigation, task procedures, persistent character records, and temporary working artifacts.
+The character workspace is not the whole story workspace. Story membership, accepted scenes, shared chronology, narrative perspective, and scene-specific dramatic action are owned by story records. Character identity, psychology, knowledge, memories, relationship perspectives, and recurring behavior remain in the character workspace. Cross-links connect these records without copying their contents.
 
-The character workspace is not the whole story workspace. Story membership, accepted scenes, shared chronology, narrative perspective, and story-level arcs are owned by story records. Character identity, psychology, knowledge, memories, and relationship perspectives remain in the character workspace. Cross-links connect these records without copying their contents.
-
-When writing, retrieve a task-specific subset of the story and character workspaces. Do not load every dossier or all historical material by default. Drafting, review, author acceptance, and character continuity updates remain separate stages.
+When writing, retrieve a task-specific subset of the story and character workspaces. Do not load every dossier or all historical material by default. Drafting, review, author acceptance, and continuity updates remain separate stages.
