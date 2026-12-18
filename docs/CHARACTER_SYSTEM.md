@@ -218,3 +218,12 @@ The foundation is useful when a creator can:
 - Compare different characters' perspectives on a shared event.
 - Review and approve AI-proposed changes before they become canon.
 - Reuse the same character foundation for interactive portrayal without making roleplay the system's primary purpose.
+
+
+## 15. Workspace and context architecture
+
+The character model is implemented within the ICM-inspired workspace architecture described in [ICM_WORKSPACE_MODEL.md](ICM_WORKSPACE_MODEL.md). A character workspace follows the same layered approach: identity and invariant rules, navigation, task procedures, persistent character records, and temporary working artifacts.
+
+The character workspace is not the whole story workspace. Story membership, accepted scenes, shared chronology, narrative perspective, and story-level arcs are owned by story records. Character identity, psychology, knowledge, memories, and relationship perspectives remain in the character workspace. Cross-links connect these records without copying their contents.
+
+When writing, retrieve a task-specific subset of the story and character workspaces. Do not load every dossier or all historical material by default. Drafting, review, author acceptance, and character continuity updates remain separate stages.
