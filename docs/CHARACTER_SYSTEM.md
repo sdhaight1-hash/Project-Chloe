@@ -37,6 +37,8 @@ These are separate because they answer different questions. A character's stable
 
 Characters should be understood in relation to a cast, a story, and a world. A shared event can affect several characters differently; a relationship is not necessarily reciprocal or symmetrical; and no character should inherit another character's private knowledge merely because the author or model knows it.
 
+Characterization is also **attention-weighted**. Not every attribute deserves equal investigative effort or descriptive space. The depth given to an aspect should respond to its personal, social, narrative, and distinctive significance, and should be revised as understanding develops. Attention, importance, emotional weight, social visibility, and narrative relevance are related but distinct; none should be used as a substitute for the others. This principle applies across character domains, not only appearance. See [Physical Characterization Model](PHYSICAL_CHARACTERIZATION_MODEL.md) for its first detailed application.
+
 ## 3. Character portrayal model
 
 Project Chloe uses three complementary acting and characterization lenses. They are practical creative vocabularies, not scientific personality tests or deterministic rules.
