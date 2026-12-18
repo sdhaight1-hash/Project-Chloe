@@ -52,6 +52,27 @@ Use explicit language to distinguish:
 - What the viewpoint character can perceive or know.
 - What the author knows but the narrator or character must not reveal.
 
+## Attentional priority and descriptive depth
+
+Character records should not give every attribute equal investigative effort or descriptive space. Allocate attention according to what is significant to the character, socially emphasized, narratively consequential, or physically distinctive. Reassess this allocation as new information changes the understanding of the character.
+
+Keep these dimensions distinct:
+
+- **Attention:** how often an aspect enters someone's awareness.
+- **Importance:** how much meaning or significance they attach to it.
+- **Emotional weight:** the strength or valence of their feelings about it.
+- **Social visibility:** how much attention or emphasis it receives from other people.
+- **Narrative relevance:** how consequential or useful it is to the story.
+- **Distinctiveness:** how much it contributes to recognizing or differentiating the character.
+
+Do not infer one dimension from another. Frequent attention does not necessarily mean emotional importance; social visibility does not prove personal significance; and narrative relevance does not mean the character cares about the subject.
+
+Track whose attention or judgment is being described. A character's own awareness, another person's actual response, the character's belief about other people's responses, and an author's interpretation are different kinds of information.
+
+Descriptive depth is an editorial decision informed by these dimensions, not a mathematical score or automatic expansion rule. A feature may need detailed objective description, subjective context, history, or social context in different proportions. Keep low-significance attributes concise when appropriate. Revisit earlier descriptions when newly discovered significance warrants greater detail, and do not preserve disproportionate detail merely because an early hypothesis was later rejected.
+
+This principle applies across domains, not only physical appearance. See [Physical Characterization Model](PHYSICAL_CHARACTERIZATION_MODEL.md) for the detailed physical application.
+
 ## Dates and chronology
 
 Use ISO 8601 dates where known: `YYYY-MM-DD`. If only an approximate date is known, say so; do not invent precision. Keep in-world dates distinct from real-world timestamps when both matter.
