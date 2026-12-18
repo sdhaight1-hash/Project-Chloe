@@ -6,11 +6,11 @@ This directory contains accepted scene records: the canonical record of what occ
 
 | Scene ID | Sequence | Working title | POV | Status | Record |
 |---|---:|---|---|---|---|
-| [scene-id] | [order] | [Title] | [Character / narrator] | [Draft / accepted / superseded] | [Path] |
+| [scene-id] | [order] | [Title] | [Character / narrator] | [Accepted / superseded] | [Path] |
 
-## Scene record template
+## Accepted scene record template
 
-Copy the following structure into a file named with the stable scene ID.
+After author acceptance, copy the accepted prose and its record metadata into a file named with the stable scene ID.
 
 ```markdown
 # Scene [ID]: [Working title]
@@ -20,9 +20,8 @@ Copy the following structure into a file named with the stable scene ID.
 - **Story ID:**
 - **Sequence / chapter:**
 - **Story-time position:**
-- **Status:** draft
-- **Draft version:**
-- **Accepted version:** [none until accepted]
+- **Editorial status:** established
+- **Accepted version:**
 
 ## Narrative instructions
 - **Narrator:**
@@ -35,7 +34,7 @@ Copy the following structure into a file named with the stable scene ID.
 - **Required beats / constraints:**
 
 ## Scene text
-[Accepted prose goes here. Drafts remain under drafts/.]
+[Accepted prose. The canonical text for this scene lives here.]
 
 ## Event record
 [Concise observable account of consequential events. Assign event IDs where useful.]
@@ -56,8 +55,7 @@ Copy the following structure into a file named with the stable scene ID.
 ## Acceptance
 - **Accepted by author:**
 - **Acceptance date:**
-- **Canonical version:**
 - **Supersedes:**
 ```
 
-The accepted scene text is the canonical prose for that scene. Do not maintain a second full copy in the chronology or character dossiers. Those records should link here.
+The accepted scene text is the canonical prose for that scene. Do not maintain a second full copy in the chronology or character dossiers. Those records should link here. Drafts and alternate versions remain in `drafts/` and must not be listed as accepted chronology.
