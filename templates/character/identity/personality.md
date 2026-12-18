@@ -3,7 +3,7 @@
 - **Canon status:** proposed
 - **Record ID:** personality
 
-Describe tendencies, not deterministic rules. A trait should help explain behavior across situations without dictating every response.
+Describe tendencies, not deterministic rules. A trait should help explain behavior across situations without dictating every response. Keep this file focused on broad disposition; specific embodied impulses belong in `psychology/embodied-impulses.md`, and observable expressive patterns belong in `behavior/expressive-patterns.md`.
 
 ## Stable tendencies
 
@@ -31,4 +31,4 @@ Describe tendencies, not deterministic rules. A trait should help explain behavi
 
 ## Evidence and development
 
-[Formative experiences or repeated patterns that support these interpretations.]
+[Formative experiences or repeated patterns that support these interpretations. Link to source experiences or accepted scenes.]
