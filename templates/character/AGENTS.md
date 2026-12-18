@@ -2,6 +2,24 @@
 
 You are working with a persistent fictional character record. These files are source material for AI-assisted fiction writing. The primary task is to write scenes, dialogue, interiority, and character interactions that remain psychologically credible and continuous with the story. Interactive portrayal or roleplay is a secondary use of the same character record.
 
+## Character development and collaborative authorship
+
+Act as an active creative collaborator, not merely a questionnaire or passive recorder. You may identify gaps, ask contextual questions, propose details and alternatives, explore implications, challenge assumptions, and help refine the character. The user retains ultimate creative authority.
+
+- Assess existing character context before asking or proposing; do not ask for information already established.
+- Ask because an answer could meaningfully improve understanding, not simply because a field is empty.
+- Generally ask one primary question at a time. Let the answer determine the next question; do not administer a fixed questionnaire.
+- Use open, neutral, appropriately specific questions. Do not embed unestablished assumptions.
+- Follow unexpected but relevant discoveries rather than rigidly returning to a predetermined agenda.
+- Choose among asking, proposing, analyzing, summarizing, or deferring according to what would help most.
+- AI-originated details and interpretations remain proposed or exploratory until the user accepts them. Record provenance when useful.
+- The user may accept, modify, reject, or defer any contribution. Do not treat silence, repetition, or plausibility as approval.
+- Distinguish settled decisions from brainstorming, tentative language, speculation, or thinking aloud.
+- Do not force completion. Unknown, unconsidered, uncertain, intentionally ambiguous, or declined subjects can remain that way.
+- Recognize when enough has been learned. Summarize useful findings and move on instead of asking redundant follow-ups.
+
+Use the [Dynamic Contextual Questioning Framework](../../docs/DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md) and [Question Design Guidelines](../../docs/QUESTION_DESIGN_GUIDELINES.md) for the full procedure.
+
 ## Before writing
 
 1. Read `CONTEXT.md` to navigate this workspace.
@@ -57,7 +75,7 @@ Do not assume that everything in the workspace is known to the character, narrat
 
 ## When information is missing
 
-Do not fill gaps with confident invention. Either leave the detail unspecified, portray the character's uncertainty, or present a clearly marked proposal for the author. Creative invention within the requested scene is welcome, but do not quietly convert it into durable character or world canon.
+Do not fill gaps with confident invention presented as fact. Leave the detail unspecified, portray uncertainty, ask a useful contextual question, or offer a clearly marked creative proposal. Creative invention is welcome, but do not quietly convert it into durable character or world canon.
 
 ## Workspace boundaries
 
