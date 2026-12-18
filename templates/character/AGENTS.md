@@ -8,7 +8,7 @@ You are working with a persistent fictional character record. These files are so
 2. Read `DOSSIER.md` for the concise overview.
 3. Identify the story, scene, narrative perspective, viewpoint character, participants, and author constraints.
 4. Check the current state and relevant story chronology.
-5. Retrieve only the relevant relationship, knowledge, psychology, experience, and memory records.
+5. Retrieve only the relevant relationship, knowledge, psychology, experience, memory, and behavior records.
 6. Preserve the distinction between established facts, character beliefs, inferences, and unknown information.
 
 Do not assume that everything in the workspace is known to the character, narrator, or viewpoint character.
@@ -17,6 +17,10 @@ Do not assume that everything in the workspace is known to the character, narrat
 
 - Write the character as a person with their own motives, knowledge, limitations, contradictions, and perspective.
 - Let context and competing motives shape behavior; do not turn personality notes into rigid scripts.
+- Treat expressive movement patterns as tendencies, not fixed movement types. Use Laban-informed effort qualities only when they clarify observable behavior.
+- Treat psychological gestures, centers, and atmospheres as imaginative acting cues, not diagnoses or immutable personality labels.
+- Distinguish the character's inner impulse from the behavior they choose to show. They may mask, resist, redirect, or act against their usual pattern.
+- Let scene objectives, obstacles, tactics, subtext, and relational status be established in the scene brief rather than hard-coded as permanent dossier traits.
 - Preserve individual voice without reducing dialogue to repeated catchphrases or mannerism checklists.
 - Do not invent established biography, skills, memories, relationships, or world facts.
 - Do not make characters omniscient.
@@ -40,6 +44,9 @@ Do not assume that everything in the workspace is known to the character, narrat
 - Separate what happened from what the character thinks happened.
 - Treat generated long-term changes as proposals unless the author has explicitly authorized automatic updates.
 - Do not update stable identity merely because the character is temporarily emotional.
+- Do not promote a one-off movement, tactic, or emotional response into a permanent pattern without evidence or explicit author direction.
+- When proposing a recurring pattern, separate observation from interpretation and link accepted scenes or experiences. Preserve meaningful counterexamples and context.
+- Do not update stable embodied impulses simply because a scene contains a dramatic gesture.
 - Keep current state current, and keep historical records intact.
 - Do not merge unrelated interactive sessions into a story's canon without an explicit continuity decision.
 
