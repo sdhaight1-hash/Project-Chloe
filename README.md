@@ -20,12 +20,15 @@ Narrator, narrative perspective, and authorial knowledge are separate from chara
 
 ## Project status
 
-**Foundation / design phase.** This repository currently defines the character data model, authoring conventions, and a reusable Markdown-first character template. Runtime tooling will follow only after the underlying model is coherent.
+**Foundation / design phase.** This repository currently defines the character data model, ICM-inspired workspace architecture, authoring conventions, and reusable Markdown-first templates. Runtime tooling will follow only after the underlying model and workflows are coherent.
 
 ## Start here
 
-- [System architecture](docs/CHARACTER_SYSTEM.md) — concepts, boundaries, and operating model.
-- [Character template](templates/character/) — copy this directory to begin a character.
+- [Character system architecture](docs/CHARACTER_SYSTEM.md) — persistent character model and narrative continuity.
+- [ICM workspace architecture](docs/ICM_WORKSPACE_MODEL.md) — context layers, navigation, ownership, and workflow boundaries.
+- [Character template](templates/character/) — persistent individual character workspace.
+- [Story template](templates/story/) — one story's cast, canon, scenes, chronology, arcs, and perspective.
+- [Series template](templates/series/) — umbrella workspace for multiple related stories.
 - [Data conventions](docs/DATA_CONVENTIONS.md) — canon status, provenance, memory, and state rules.
 
 ## Design principles
@@ -33,13 +36,16 @@ Narrator, narrative perspective, and authorial knowledge are separate from chara
 - Optimize first for fiction writing, narrative continuity, and character development.
 - Treat characters as members of a cast embedded in stories and shared worlds.
 - Keep character identity, narrator, point of view, and authorial knowledge distinct.
+- Use hierarchical, selective context delivery rather than loading entire workspaces.
+- Give every durable fact one canonical home; use links and indexes instead of copies.
+- Separate drafting, review, acceptance, and continuity updates.
+- Keep intermediate artifacts editable and unaccepted until the author promotes them.
 - Human-readable and editable first.
 - Model and provider independent.
 - Persistent identity separated from temporary state.
 - Character knowledge separated from world canon and author knowledge.
 - Experiences preserved as records; memories are derived, subjective, and selective.
 - No silent promotion of AI suggestions or inferences into canon.
-- Retrieve context selectively for the current writing task.
 - Keep the initial system boring: Markdown and JSON before databases, embeddings, or agent frameworks.
 
 ## Non-goals for the first milestone
