@@ -7,7 +7,8 @@ This is the navigation layer for one story. Read it after `CLAUDE.md`. Do not lo
 | Path | Layer | Responsibility |
 |---|---:|---|
 | `STORY.md` | 3 | Canonical story identity, premise, scope, and story-level rules |
-| `AGENTS.md` | 2 | Reusable drafting, review, and acceptance procedures |
+| `AGENTS.md` | 2 | Invariant workspace rules and task routing |
+| `instructions/` | 2 | Single-purpose procedures for drafting, review, acceptance, and character updates |
 | `cast/README.md` | 3 | Story membership and links to character workspaces |
 | `canon/README.md` | 3 | Story-specific established facts and source links |
 | `chronology/README.md` | 3 | Ordered index of accepted events and scenes |
@@ -20,16 +21,16 @@ This is the navigation layer for one story. Read it after `CLAUDE.md`. Do not lo
 ## Task routes
 
 ### Draft a scene
-Read `STORY.md`, the relevant task instructions in `AGENTS.md`, the applicable perspective record, the scene brief, relevant chronology entries, and only the participating characters' relevant records.
+Read [draft-scene.md](instructions/draft-scene.md), `STORY.md`, the applicable perspective record, the scene brief, relevant chronology entries, and only the participating characters' relevant records.
 
 ### Review continuity
-Read the scene under review, its intended chronology position, relevant accepted scenes, the characters' knowledge and state at that point, and any open continuity issues.
+Read [review-scene.md](instructions/review-scene.md), the scene under review, its intended chronology position, relevant accepted scenes, the characters' knowledge and state at that point, and any open continuity issues.
 
 ### Accept a scene
-Review the final draft and its proposed canon changes. On author approval, promote the scene into the accepted scene records and update the chronology and affected character records. Keep the draft or revision history according to the project's retention policy.
+Read [accept-scene.md](instructions/accept-scene.md). Promote only the exact author-approved version into the accepted scene records and update the chronology. Character updates remain a separate stage.
 
-### Update a character arc
-Read the arc record, relevant accepted events, and the character's current psychology, experience, and state. Record evidence and distinguish planned development from development that has actually occurred.
+### Update character continuity
+Read [update-character.md](instructions/update-character.md), the accepted event, and only the affected character records. Update only what the event supports.
 
 ## Canonical ownership
 
