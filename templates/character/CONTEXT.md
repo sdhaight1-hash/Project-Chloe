@@ -19,7 +19,7 @@ This file is the navigation layer for this character workspace. Read it after `C
 | `history/` | Biography, formative events, chronology |
 | `experiences/` | Records of consequential events |
 | `memory/` | Memory index and consolidated recollections |
-| `behavior/` | Expressive movement, habits, social patterns, recurring tactics, dialogue |
+| `behavior/` | Physicality, expressive movement, habits, social patterns, recurring tactics, dialogue |
 | `state/` | Mutable present-tense state |
 | `artifacts/` | Portraits and reference materials |
 
@@ -34,7 +34,7 @@ Chloe should orient to the author's objective, identify the most useful opportun
 ## Retrieval routes
 
 ### Develop physical characterization
-Read `identity/appearance.md` and the [Physical Characterization Model](../../docs/PHYSICAL_CHARACTERIZATION_MODEL.md). When the author supplies a visual reference for physical analysis, also follow the [Physical Reference Image Analysis Protocol](../../docs/PHYSICAL_REFERENCE_IMAGE_ANALYSIS_PROTOCOL.md). Treat image analysis as Layer 4 working material until reviewed; keep visual estimates distinct from measured or author-established facts. Retrieve relevant physical history, character statements, accepted experiences, and social interactions as needed. Give additional descriptive attention to aspects whose personal, social, narrative, or distinctive significance warrants it; do not assume every feature needs equal depth.
+Read `identity/appearance.md` and the [Physical Characterization Model](../../docs/PHYSICAL_CHARACTERIZATION_MODEL.md). When developing how the character moves and behaves physically, read `behavior/physicality.md` when present and follow the [Physicality Model](../../docs/PHYSICALITY_MODEL.md). When the author supplies a visual reference for physical analysis, also follow the [Physical Reference Image Analysis Protocol](../../docs/PHYSICAL_REFERENCE_IMAGE_ANALYSIS_PROTOCOL.md). Treat image analysis as Layer 4 working material until reviewed; keep visual estimates distinct from measured or author-established facts. Retrieve relevant physical history, character statements, accepted experiences, and social interactions as needed. Give additional descriptive attention to aspects whose personal, social, narrative, or distinctive significance warrants it; do not assume every feature or behavior needs equal depth.
 
 ### Write a scene
 Start from the story's scene brief and narrative perspective. Retrieve this character's dossier, current state, relevant psychology and embodied impulses, expressive behavior, knowledge, relationships with scene participants, and only the memories or experiences that bear on the scene. The scene brief owns immediate circumstances, objectives, obstacles, tactics, subtext, status dynamics, and moment-before.
@@ -53,4 +53,4 @@ Indexes and the dossier are navigational summaries. They must link to canonical 
 
 ## Project conventions
 
-See [data conventions](../../docs/DATA_CONVENTIONS.md), the [character portrayal model](../../docs/CHARACTER_SYSTEM.md#3-character-portrayal-model), the [physical characterization model](../../docs/PHYSICAL_CHARACTERIZATION_MODEL.md), and the [ICM workspace model](../../docs/ICM_WORKSPACE_MODEL.md) for status, provenance, chronology, context layers, and update rules.
+See [data conventions](../../docs/DATA_CONVENTIONS.md), the [character portrayal model](../../docs/CHARACTER_SYSTEM.md#3-character-portrayal-model), the [physical characterization model](../../docs/PHYSICAL_CHARACTERIZATION_MODEL.md), the [physicality model](../../docs/PHYSICALITY_MODEL.md), and the [ICM workspace model](../../docs/ICM_WORKSPACE_MODEL.md) for status, provenance, chronology, context layers, and update rules.
