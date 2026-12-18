@@ -53,7 +53,7 @@ Details: [psychology/](psychology/) and [embodied-impulses.md](psychology/embodi
 - **Characteristic presence:** [Inner or projected atmosphere, when useful.]
 - **Recurring behavioral strategy:** [Typical ways of pursuing goals; not a script.]
 
-Details: [behavior/expressive-patterns.md](behavior/expressive-patterns.md)
+Details: [behavior/physicality.md](behavior/physicality.md) and [behavior/expressive-patterns.md](behavior/expressive-patterns.md)
 
 ## Knowledge and capabilities
 
@@ -81,7 +81,7 @@ Details: [state/current-state.json](state/current-state.json)
 
 ## Voice and behavior
 
-[Short description and link to examples.]
+[Short description of characteristic communication and broader expressive behavior.]
 
 Details: [behavior/](behavior/)
 
