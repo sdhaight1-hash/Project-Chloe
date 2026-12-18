@@ -12,6 +12,9 @@ These rules apply to all work in this story. The author remains the authority fo
 - Shared events do not imply shared knowledge or identical memories.
 - Drafts, alternate versions, and review reports are not canon.
 - Do not merge unrelated roleplay or alternate-continuity material into this story.
+- Scene briefs are planning artifacts. They describe immediate dramatic action but do not establish what happened or create permanent character facts.
+- The character dossier supplies recurring tendencies and history; the scene brief supplies immediate objectives, obstacles, tactics, subtext, status dynamics, and moment-before.
+- Do not force a scene to follow a character's baseline if the circumstances, deliberate mask, or authorial direction justify a different choice.
 
 ## Task instructions
 
