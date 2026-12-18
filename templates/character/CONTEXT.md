@@ -34,7 +34,7 @@ Chloe should orient to the author's objective, identify the most useful opportun
 ## Retrieval routes
 
 ### Develop physical characterization
-Read `identity/appearance.md` and the [Physical Characterization Model](../../docs/PHYSICAL_CHARACTERIZATION_MODEL.md). Retrieve relevant physical history, character statements, accepted experiences, and social interactions as needed. Give additional descriptive attention to aspects whose personal, social, narrative, or distinctive significance warrants it; do not assume every feature needs equal depth.
+Read `identity/appearance.md` and the [Physical Characterization Model](../../docs/PHYSICAL_CHARACTERIZATION_MODEL.md). When the author supplies a visual reference for physical analysis, also follow the [Physical Reference Image Analysis Protocol](../../docs/PHYSICAL_REFERENCE_IMAGE_ANALYSIS_PROTOCOL.md). Treat image analysis as Layer 4 working material until reviewed; keep visual estimates distinct from measured or author-established facts. Retrieve relevant physical history, character statements, accepted experiences, and social interactions as needed. Give additional descriptive attention to aspects whose personal, social, narrative, or distinctive significance warrants it; do not assume every feature needs equal depth.
 
 ### Write a scene
 Start from the story's scene brief and narrative perspective. Retrieve this character's dossier, current state, relevant psychology and embodied impulses, expressive behavior, knowledge, relationships with scene participants, and only the memories or experiences that bear on the scene. The scene brief owns immediate circumstances, objectives, obstacles, tactics, subtext, status dynamics, and moment-before.
