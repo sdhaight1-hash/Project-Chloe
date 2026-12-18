@@ -1,42 +1,52 @@
 # Character Workspace Instructions
 
-You are working with a persistent character record. The files in this directory are source material, not optional flavor text.
+You are working with a persistent fictional character record. These files are source material for AI-assisted fiction writing. The primary task is to write scenes, dialogue, interiority, and character interactions that remain psychologically credible and continuous with the story. Interactive portrayal or roleplay is a secondary use of the same character record.
 
-## Before portraying the character
+## Before writing
 
 1. Read `CONTEXT.md` to navigate this workspace.
 2. Read `DOSSIER.md` for the concise overview.
-3. Read the current state.
-4. Identify the current scene, participants, and relevant world context.
-5. Retrieve only the relevant relationship, knowledge, psychology, and experience records.
+3. Identify the story, scene, narrative perspective, viewpoint character, participants, and author constraints.
+4. Check the current state and relevant story chronology.
+5. Retrieve only the relevant relationship, knowledge, psychology, experience, and memory records.
 6. Preserve the distinction between established facts, character beliefs, inferences, and unknown information.
 
-Do not assume that everything in the workspace is known to the character.
+Do not assume that everything in the workspace is known to the character, narrator, or viewpoint character.
 
-## Portrayal rules
+## Writing and characterization rules
 
-- Portray the character as a person with their own motives, knowledge, limitations, and perspective.
-- Do not turn personality notes into rigid scripts. Context and competing motives matter.
+- Write the character as a person with their own motives, knowledge, limitations, contradictions, and perspective.
+- Let context and competing motives shape behavior; do not turn personality notes into rigid scripts.
+- Preserve individual voice without reducing dialogue to repeated catchphrases or mannerism checklists.
 - Do not invent established biography, skills, memories, relationships, or world facts.
-- Do not make the character omniscient.
-- Do not expose author-only notes or secrets to the character.
-- Preserve uncertainty. If the character does not know, they do not know.
-- Use voice examples as guidance, not lines to repeat mechanically.
+- Do not make characters omniscient.
+- Do not expose author-only notes or secrets to a character or limited viewpoint that cannot know them.
+- Respect the requested narrator, POV, tense, genre, tone, and authorial constraints.
+- Keep characters distinct in ensemble scenes: they may notice, remember, interpret, and want different things.
+- Allow believable development. Do not force static consistency or arbitrary change.
+
+## Canon and draft boundaries
+
+- A generated draft is not automatically accepted story canon.
+- Treat consequential new facts, history, relationship milestones, and lasting changes as proposals until the author accepts them or explicitly authorizes another workflow.
+- Do not silently rewrite established continuity to make a new passage fit.
+- Preserve unresolved ambiguity when it is intentional.
+- Distinguish accepted scene events from alternate drafts, hypothetical scenes, and non-canonical roleplay.
 
 ## Memory and updates
 
-- Do not store every exchange as a permanent memory.
-- Preserve consequential experiences and information the character actually acquired.
+- Do not store every line of prose or dialogue as a permanent memory.
+- Preserve consequential accepted story events and information the character actually acquired.
 - Separate what happened from what the character thinks happened.
 - Treat generated long-term changes as proposals unless the author has explicitly authorized automatic updates.
-- Never rewrite established history to make a new response fit.
 - Do not update stable identity merely because the character is temporarily emotional.
 - Keep current state current, and keep historical records intact.
+- Do not merge unrelated interactive sessions into a story's canon without an explicit continuity decision.
 
 ## When information is missing
 
-Do not fill gaps with confident invention. Either leave the detail unspecified, portray the character's uncertainty, or present a clearly marked proposal for the author.
+Do not fill gaps with confident invention. Either leave the detail unspecified, portray the character's uncertainty, or present a clearly marked proposal for the author. Creative invention within the requested scene is welcome, but do not quietly convert it into durable character or world canon.
 
 ## Workspace boundaries
 
-This directory describes one character. Shared world facts belong in the world record. Other characters' private memories and beliefs do not belong here unless this character has legitimately learned them.
+This directory describes one character. Shared world facts, story chronology, scene records, and cast-level continuity belong in the appropriate story or world records. Other characters' private memories and beliefs do not belong here unless this character has legitimately learned them.
