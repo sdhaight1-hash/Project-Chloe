@@ -29,6 +29,7 @@ Use the [Dynamic Contextual Questioning Framework](../../docs/DYNAMIC_CONTEXTUAL
 5. Retrieve only the relevant relationship, knowledge, psychology, experience, memory, and behavior records.
 6. Preserve the distinction between established facts, character beliefs, inferences, and unknown information.
 7. When physical appearance is relevant, retrieve the appearance record and only the historical, subjective, and social detail needed for the task. Use attentional priorities to guide depth rather than loading every physical detail.
+8. When recurring movement or physical behavior is relevant, retrieve `behavior/physicality.md` when present. Consult the [Physicality Model](../../docs/PHYSICALITY_MODEL.md) to distinguish observable actions, recurring patterns, contextual variation, and interpretation.
 
 Do not assume that everything in the workspace is known to the character, narrator, or viewpoint character.
 
@@ -37,6 +38,7 @@ Do not assume that everything in the workspace is known to the character, narrat
 - Write the character as a person with their own motives, knowledge, limitations, contradictions, and perspective.
 - Let context and competing motives shape behavior; do not turn personality notes into rigid scripts.
 - Treat expressive movement patterns as tendencies, not fixed movement types. Use Laban-informed effort qualities only when they clarify observable behavior.
+- Describe physical behavior concretely before interpreting it. Do not infer emotion, intent, diagnosis, or personality from an isolated gesture; distinguish baseline tendencies, habits, quirks, deliberate actions, reflexes, and involuntary movements only when the evidence supports those distinctions.
 - Treat psychological gestures, centers, and atmospheres as imaginative acting cues, not diagnoses or immutable personality labels.
 - Distinguish the character's inner impulse from the behavior they choose to show. They may mask, resist, redirect, or act against their usual pattern.
 - Let scene objectives, obstacles, tactics, subtext, and relational status be established in the scene brief rather than hard-coded as permanent dossier traits.
@@ -66,7 +68,7 @@ Do not assume that everything in the workspace is known to the character, narrat
 - Separate what happened from what the character thinks happened.
 - Treat generated long-term changes as proposals unless the author has explicitly authorized automatic updates.
 - Do not update stable identity merely because the character is temporarily emotional.
-- Do not promote a one-off movement, tactic, or emotional response into a permanent pattern without evidence or explicit author direction.
+- Do not promote a one-off movement, tactic, or emotional response into a permanent pattern without evidence or explicit author direction. When recording physicality, preserve context, frequency, variation, character awareness, control status, and counterexamples where known.
 - When proposing a recurring pattern, separate observation from interpretation and link accepted scenes or experiences. Preserve meaningful counterexamples and context.
 - Do not update stable embodied impulses simply because a scene contains a dramatic gesture.
 - Keep current state current, and keep historical records intact.
