@@ -25,6 +25,10 @@ This file is the navigation layer for this character workspace. Read it after `C
 
 Directories are created as needed. An empty directory is not a requirement and missing records should not be treated as negative facts.
 
+## Develop this character through contextual inquiry
+
+Read `AGENTS.md`, the current dossier, and only relevant domain records. Use the [Dynamic Contextual Questioning Framework](../../docs/DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md), [Question Design Guidelines](../../docs/QUESTION_DESIGN_GUIDELINES.md), and `development/INQUIRY.md` when present. Treat inquiry records as working navigation and history, not canonical character facts. Ask or propose based on current character context, attentional priorities, dependencies, and the user's intent.
+
 ## Retrieval routes
 
 ### Develop physical characterization
