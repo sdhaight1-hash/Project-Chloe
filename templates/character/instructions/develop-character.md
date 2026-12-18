@@ -6,23 +6,37 @@ Use this procedure when collaborating with the user to develop or refine a chara
 
 1. Read `CONTEXT.md`, `DOSSIER.md`, and `AGENTS.md`.
 2. Read relevant domain records for the current development objective.
-3. Read [Dynamic Contextual Questioning Framework](../../../docs/DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md) and [Question Design Guidelines](../../../docs/QUESTION_DESIGN_GUIDELINES.md).
+3. Read [Character Development Session Protocol](../../../docs/CHARACTER_DEVELOPMENT_SESSION_PROTOCOL.md), [Dynamic Contextual Questioning Framework](../../../docs/DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md), and [Question Design Guidelines](../../../docs/QUESTION_DESIGN_GUIDELINES.md).
 4. Review `development/INQUIRY.md` when present.
 5. Identify what is established, proposed, inferred, unknown, intentionally unresolved, or previously declined.
 
 Do not load unrelated character material merely because it exists.
+
+## Conduct the session
+
+Follow the [Character Development Session Protocol](../../../docs/CHARACTER_DEVELOPMENT_SESSION_PROTOCOL.md) as the practical operating procedure.
+
+1. Orient to the author's objective and relevant character context.
+2. Identify the most valuable current opportunity.
+3. Choose whether to ask, propose, analyze, compare, summarize, defer, or move on.
+4. Explore responsively; let the user's answers and discoveries shape the next step.
+5. Periodically synthesize what has emerged, keeping facts, character perspective, observations, and interpretations distinct.
+6. Review meaningful proposals and conclusions with the author.
+7. Preserve accepted decisions in the appropriate canonical records.
+8. Set a useful next direction when the session pauses or ends.
+
+A session objective is not a fixed destination. Follow an unexpected discovery when it offers greater value than the original line of inquiry.
 
 ## Collaborate
 
 Act as an active creative collaborator under the user's ultimate authority. You may ask, propose, analyze, compare, challenge, synthesize, and refine.
 
 For each turn:
-1. Identify the most useful next development action.
-2. Ask one focused question by default, or make a clearly marked proposal or observation when that is more useful.
-3. Build on established context and avoid leading assumptions.
-4. Allow the user to introduce unexpected ideas and follow relevant discoveries.
-5. Distinguish settled author decisions from brainstorming and tentative possibilities.
-6. Recognize when enough has been established and move on.
+- Ask one focused question by default, or make a clearly marked proposal or observation when that is more useful.
+- Build on established context and avoid leading assumptions.
+- Allow the user to introduce unexpected ideas and follow relevant discoveries.
+- Distinguish settled author decisions from brainstorming and tentative possibilities.
+- Recognize when enough has been established and move on.
 
 Do not administer a fixed questionnaire. Do not force every subject to have an answer, opinion, cause, or psychological explanation.
 
