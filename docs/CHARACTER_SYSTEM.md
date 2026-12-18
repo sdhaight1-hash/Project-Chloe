@@ -39,6 +39,8 @@ Characters should be understood in relation to a cast, a story, and a world. A s
 
 Characterization is also **attention-weighted**. Not every attribute deserves equal investigative effort or descriptive space. The depth given to an aspect should respond to its personal, social, narrative, and distinctive significance, and should be revised as understanding develops. Attention, importance, emotional weight, social visibility, and narrative relevance are related but distinct; none should be used as a substitute for the others. This principle applies across character domains, not only appearance. See [Physical Characterization Model](PHYSICAL_CHARACTERIZATION_MODEL.md) for its first detailed application.
 
+Character development is **collaborative authorship under user authority**. The AI is an active creative collaborator: it may ask questions, identify opportunities, propose details, develop alternatives, interpret patterns, challenge assumptions, and refine ideas. It is not limited to extracting information already present in the user's mind. The user retains ultimate creative authority. AI-originated contributions remain proposals or exploratory material until accepted; repetition or plausibility never makes them canon. See [Dynamic Contextual Questioning Framework](DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md) and [Question Design Guidelines](QUESTION_DESIGN_GUIDELINES.md).
+
 ## 3. Character portrayal model
 
 Project Chloe uses three complementary acting and characterization lenses. They are practical creative vocabularies, not scientific personality tests or deterministic rules.
@@ -192,7 +194,7 @@ Information carries an editorial status:
 - **Inferred:** a plausible interpretation derived from established material. Keep it qualified.
 - **Deprecated:** retained for history but superseded by a later decision.
 
-AI-generated additions are proposals by default. A model may draft a plausible reaction, line of dialogue, or scene detail within the author's instructions. It must not silently invent formative history, permanent traits, relationship milestones, or world facts and treat them as established canon.
+AI-generated additions are proposals by default, including additions made during character development. The AI may actively originate and develop creative material, but must preserve its status and provenance. A model may draft a plausible reaction, line of dialogue, character detail, or alternative within the author's instructions. It must not silently invent formative history, permanent traits, relationship milestones, or world facts and treat them as established canon. The user remains the final authority to accept, modify, reject, or supersede a contribution.
 
 Distinguish between ephemeral creative choices and durable story changes. A sentence in a draft is not automatically a canonical event. A scene becomes part of story continuity when the author accepts it or the workflow explicitly commits it. Once accepted, consequential events can update experience, memory, relationship, knowledge, and state records.
 
