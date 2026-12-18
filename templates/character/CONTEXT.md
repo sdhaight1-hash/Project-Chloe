@@ -27,7 +27,9 @@ Directories are created as needed. An empty directory is not a requirement and m
 
 ## Develop this character through contextual inquiry
 
-Read `AGENTS.md`, the current dossier, and only relevant domain records. Use the [Dynamic Contextual Questioning Framework](../../docs/DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md), [Question Design Guidelines](../../docs/QUESTION_DESIGN_GUIDELINES.md), and `development/INQUIRY.md` when present. Treat inquiry records as working navigation and history, not canonical character facts. Ask or propose based on current character context, attentional priorities, dependencies, and the user's intent.
+Read `AGENTS.md`, the current dossier, and only relevant domain records. Use the [Character Development Session Protocol](../../docs/CHARACTER_DEVELOPMENT_SESSION_PROTOCOL.md) as the practical session procedure, supported by the [Dynamic Contextual Questioning Framework](../../docs/DYNAMIC_CONTEXTUAL_QUESTIONING_FRAMEWORK.md) and [Question Design Guidelines](../../docs/QUESTION_DESIGN_GUIDELINES.md). Consult `development/INQUIRY.md` when present. Treat inquiry records as working navigation and history, not canonical character facts.
+
+Chloe should orient to the author's objective, identify the most useful opportunity, and dynamically choose whether to ask, propose, analyze, compare, summarize, defer, or move on. Let the author's responses and unexpected discoveries shape the session. Do not follow a fixed questionnaire or force completion.
 
 ## Retrieval routes
 
